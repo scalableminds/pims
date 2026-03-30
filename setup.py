@@ -9,7 +9,7 @@ except IOError:
     descr = ''
 
 setup_parameters = dict(
-    name="PIMS",
+    name="scm-pims",
     license="BSD-3-clause",
     version=versioneer.get_version(),
     cmdclass=versioneer.get_cmdclass(),
