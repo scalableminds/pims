@@ -1,3 +1,10 @@
+This is a fork of pims, which is published as `scm-pims`.
+
+Changes to the upstream:
+
+- Remove `skimage.io`, which has been deprecated: https://github.com/soft-matter/pims/pull/467
+
+
 pims: Python Image Sequence
 =========================
 
