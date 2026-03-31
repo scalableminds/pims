@@ -6,6 +6,7 @@
 *.swp
 build/*
 dist/*
+scm_pims.egg-info/*
 pims.egg-info/*
 PIMS.egg-info/*
 pims/version.py

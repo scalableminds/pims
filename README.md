@@ -69,3 +69,22 @@ This package was developed in part by Casper van der Wel, as part of his
 PhD thesis work in Daniela Kraft's group at the Huygens-Kamerlingh-Onnes laboratory,
 Institute of Physics, Leiden University, The Netherlands. This work was
 supported by the Netherlands Organisation for Scientific Research (NWO/OCW).
+
+
+Releasing
+---------
+
+```
+# Commit and tag
+git commit ...
+git tag v0.7.1
+
+# Checkout tag
+git checkout v0.7.1
+
+# Create dist files
+uvx --from build pyproject-build
+
+# Upload
+TWINE_PASSWORD=... uvx twine upload --username __token__ --verbose dist/*
+```
